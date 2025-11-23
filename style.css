@@ -1,0 +1,66 @@
+/* 1. 全体の設定 (背景色やフォント) */
+body {
+    font-family: "Helvetica Neue", Arial, sans-serif; /* かっこいいフォント */
+    background-color: #f0f2f5; /* 薄いグレーの背景 */
+    color: #333;
+    
+    /* 画面のど真ん中に配置する魔法 (Flexbox) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* 画面いっぱいの高さ */
+    margin: 0;
+}
+
+/* 2. アプリのカード部分 */
+.container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px; /* 角を丸くする */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* 影をつけて浮き上がらせる */
+    text-align: center; /* 文字を真ん中に */
+    width: 90%;
+    max-width: 500px;
+}
+
+/* 3. ボタンの共通デザイン */
+button {
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 24px;
+    margin: 5px;
+    border: none;
+    border-radius: 50px; /* 丸いボタン */
+    cursor: pointer; /* マウスを乗せたら指の形にする */
+    transition: transform 0.1s; /* クリックした時のアニメーション用 */
+}
+
+/* ボタンを押した時の「ペコッ」となる動き */
+button:active {
+    transform: scale(0.95);
+}
+
+/* 4. 各ボタンの色 */
+#add-btn {
+    background-color: #007bff; /* 青 */
+    color: white;
+}
+
+#reset-btn {
+    background-color: #e4e6eb; /* グレー */
+    color: black;
+}
+
+#change-btn {
+    background-color: transparent;
+    border: 1px solid #ccc;
+    font-size: 12px;
+    padding: 5px 10px;
+}
+
+/* 5. 無効になったボタン (disabled) の見た目 */
+button:disabled {
+    background-color: #ccc !important;
+    cursor: not-allowed; /* 禁止マーク */
+    transform: none;
+}
